@@ -11,6 +11,9 @@ body{
     
 }
 
+tr{
+    gap: 2px;
+}
 
 
 .calculator{
